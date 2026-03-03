@@ -1,0 +1,26 @@
+{
+    "services":[
+        {"id": "prod", "icon": "headphones", "title": "Producción musical"},
+        {"id": "beats", "icon": "brain", "title": "Beats originales"},
+        {"id": "mix", "icon": "sliders", "title": "Mix"},
+        {"id": "master", "icon": "speaker", "title": "Master"},
+        {"id": "rec", "icon": "mic", "title": "Grabación & edición"},
+        {"id": "loops", "icon": "puzzle", "title": "Loops"},
+        {"id": "drums", "icon": "drum", "title": "Drumkits"},
+        {"id": "packs", "icon": "package", "title": "Paquetes completos"}
+    ],
+    "whatIDo":[
+        "Producción musical completa",
+        "Beats originales adaptados a tu estilo",
+        "Mix & Master con estándar profesional",
+        "Grabación y edición vocal",
+        "Loops y drumkits propios",
+        "Ajustes finales y entregables listos para distribución"
+    ],
+    "whyMe":[
+        "Cargo el proyecto de inicio a fin",
+        "Trabajo bajo presión y con fechas",
+        "Me adapto a tu sonido y referencia",
+        "Todo claro, cero desorden"
+    ]
+}
